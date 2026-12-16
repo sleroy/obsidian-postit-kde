@@ -275,3 +275,9 @@ mypy src
 ## License
 
 [MIT](LICENSE) © sleroy
+
+---
+
+## Author
+
+Maintained by [Sylvain Leroy](https://sylvainleroy.com/). More articles on AWS migration, Java modernization and AI agents on the [blog](https://sylvainleroy.com/).
